@@ -1,7 +1,7 @@
 <h1 align="center">DLCNatsuki</h1>
 
 <p align="center">
-  <em>电气工程 · 喜欢把大问题拆成今天能做的那一段</em>
+  <em>Ciallo～</em>
 </p>
 
 <p align="center">
@@ -54,11 +54,10 @@
 | [DLCNatsuki.github.io](https://github.com/DLCNatsuki/DLCNatsuki.github.io) | 个人博客（Hugo） |
 | [QQ-group-stats](https://github.com/DLCNatsuki/QQ-group-stats) | 群聊数据的统计小工具 |
 
-## 🌱 最近在学
+## 🌱 最近动态
 
-- 电路分析基础、高等数学
-- Python 数据分析（numpy / pandas / scipy / scikit-learn）
-- LaTeX 排版
+- Go语言😋
+- 独立游戏2008.exe开发
 
 ---
 
